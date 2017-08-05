@@ -2,7 +2,7 @@
 ```javascript
 const blockforgeOptions = {
   // Set the web socket URL
-  server: `http://localhost:8080`,
+  server: `http://localhost:8080`, // optional
 
   // Set block detection options
   blocks: {
@@ -48,6 +48,7 @@ channel.listenFor(`blue-square-block`)
     const position = block.position;
     const color    = block.color;
 
+    const sender    = context.sender // 'server' or 'local'
     const detected  = context.detected;
     const removed   = context.removed;
     const neighbors = context.neighbors;
