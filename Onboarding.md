@@ -1,5 +1,3 @@
-## Software Development Soft Skills
-
 #### Big Idea
 Today, businesses desire individuals with the role of software developer to have a strong set of soft skills *more* than hard skills (technical knowledge).  There is a prevailing **cultural misconception** that collaborations desire a "genius" developer when in reality teams desire functional, pragmatic contributors.
 
