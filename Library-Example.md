@@ -1,3 +1,12 @@
+# Functional Concepts
+- Block code should be read from top to bottom.
+- Block code should be read from left to right.
+- Block code lines can be in segments separated by some block version of a semicolon.
+- Block code lines can be disabled by a block version of a "line comment".
+- Block code could be rendered manually.
+- Block code could be rendered at an interval.
+- Block code code be rendered in real time.
+
 # Setup
 ```javascript
 const blockforgeOptions = {
